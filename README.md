@@ -1,0 +1,1 @@
+# patchcore-mvtec-anomaly-detection
