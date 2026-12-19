@@ -1,0 +1,7 @@
+{
+  "bottle": {
+    "image_auroc": 100.0,
+    "pixel_auroc": 98.36,
+    "n_test": 83
+  }
+}
