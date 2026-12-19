@@ -3,5 +3,20 @@
     "image_auroc": 100.0,
     "pixel_auroc": 98.36,
     "n_test": 83
+  },
+  "hazelnut": {
+    "image_auroc": 100.0,
+    "pixel_auroc": 98.42,
+    "n_test": 110
+  },
+  "screw": {
+    "image_auroc": 97.64,
+    "pixel_auroc": 98.85,
+    "n_test": 160
+  },
+  "carpet": {
+    "image_auroc": 98.96,
+    "pixel_auroc": 98.82,
+    "n_test": 117
   }
 }
