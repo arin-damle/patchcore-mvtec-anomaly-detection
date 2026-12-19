@@ -4,6 +4,10 @@ A from-scratch PyTorch re-implementation of [PatchCore](https://arxiv.org/abs/21
 
 ![bottle example](assets/bottle_example_0.png)
 
+## Demo
+
+![Gradio demo](assets/demo.png)
+
 ## Approach
 
 1. **Features:** WideResNet50 (ImageNet weights), layer2 and layer3 patch features, aggregated over a 3x3 neighbourhood and concatenated (1536-dim per patch).
